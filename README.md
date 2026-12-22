@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **AI/ML**
 
-- 👯 I’m looking to collaborate on [LLUMEN](https://github.com/adri-mon/LLUMEN)
+- 👯 Do check and contribute on [LLUMEN](https://github.com/adri-mon/LLUMEN)
 
 - 👨‍💻 All of my projects are available at [https://github.com/adri-mon](https://github.com/adri-mon)
 
